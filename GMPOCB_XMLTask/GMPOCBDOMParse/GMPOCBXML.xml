@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fitnesz_nyilvantartas xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                       xsi:noNamespaceSchemaLocation="../GMPOCB_XMLSchema.xsd">
+
+    <!-- ==================== EDZŐK ==================== -->
+    <edzok>
+        <!-- Kovács Gábor -->
+        <edzo ekod="E01">
+            <nev>Kovács Gábor</nev>
+            <szakirany>Funkcionális edzés</szakirany>
+            <email>kovacs.gabor@fitnesz.hu</email>
+        </edzo>
+
+        <!-- Szabó Eszter -->
+        <edzo ekod="E02">
+            <nev>Szabó Eszter</nev>
+            <szakirany>Gerinctorna és pilates</szakirany>
+            <email>szabo.eszter@fitnesz.hu</email>
+        </edzo>
+    </edzok>
+
+    <!-- ==================== TERMEK ==================== -->
+    <termek>
+        <!-- 101-es terem -->
+        <terem teremKod="TR01">
+            <teremSzam>101</teremSzam>
+            <kapacitas>20</kapacitas>
+            <emelet>1</emelet>
+        </terem>
+
+        <!-- 204-es terem -->
+        <terem teremKod="TR02">
+            <teremSzam>204</teremSzam>
+            <kapacitas>15</kapacitas>
+            <emelet>2</emelet>
+        </terem>
+    </termek>
+
+    <!-- ==================== ÓRÁK ==================== -->
+    <orak>
+        <!-- Reggeli köredzés -->
+        <ora okod="O01" ekod="E01" teremKod="TR01">
+            <megnevezes>Reggeli köredzés</megnevezes>
+            <idopont>2026-12-03T08:00:00</idopont>
+            <maxLetszam>20</maxLetszam>
+        </ora>
+
+        <!-- Esti gerinctorna -->
+        <ora okod="O02" ekod="E02" teremKod="TR02">
+            <megnevezes>Esti gerinctorna</megnevezes>
+            <idopont>2026-12-03T18:00:00</idopont>
+            <maxLetszam>15</maxLetszam>
+        </ora>
+    </orak>
+
+    <!-- ==================== TAGOK ==================== -->
+    <tagok>
+        <!-- T01 tag -->
+        <tag tkod="T01">
+            <cim>
+                <varos>Miskolc</varos>
+                <utca>Egyetemváros</utca>
+                <hazszam>12</hazszam>
+            </cim>
+            <telefonok>
+                <telefon>+36301112233</telefon>
+                <telefon>+36204445566</telefon>
+            </telefonok>
+            <szuletesiEv>1999</szuletesiEv>
+        </tag>
+
+        <!-- T02 tag -->
+        <tag tkod="T02">
+            <cim>
+                <varos>Miskolc</varos>
+                <utca>Széchenyi utca</utca>
+                <hazszam>45</hazszam>
+            </cim>
+            <telefonok>
+                <telefon>+36702223344</telefon>
+                <telefon>+36309998877</telefon>
+            </telefonok>
+            <szuletesiEv>2001</szuletesiEv>
+        </tag>
+    </tagok>
+
+    <!-- ==================== TAGSÁGI KÁRTYÁK ==================== -->
+    <tagsagiKartyak>
+        <!-- K01 bérlet -->
+        <tagsagiKartya kartyaKod="K01" tkod="T01">
+            <tipus>Havi bérletes</tipus>
+            <allapot>Aktiv</allapot>
+            <kiadvaDatum>2026-11-01</kiadvaDatum>
+        </tagsagiKartya>
+
+        <!-- K02 kártya -->
+        <tagsagiKartya kartyaKod="K02" tkod="T02">
+            <tipus>Diák</tipus>
+            <allapot>Aktiv</allapot>
+            <kiadvaDatum>2026-11-15</kiadvaDatum>
+        </tagsagiKartya>
+    </tagsagiKartyak>
+
+    <!-- ==================== JELENTKEZÉSEK M:N  ==================== -->
+    <jelentkezesek>
+        <!-- Jelentkezés T01 - O01 -->
+        <jelentkezes tkod="T01" okod="O01">
+            <jelentkezDatum>2026-11-28</jelentkezDatum>
+        </jelentkezes>
+
+        <!-- Jelentkezés T02 - O02 -->
+        <jelentkezes tkod="T02" okod="O02">
+            <jelentkezDatum>2026-11-29</jelentkezDatum>
+        </jelentkezes>
+    </jelentkezesek>
+
+</fitnesz_nyilvantartas>
