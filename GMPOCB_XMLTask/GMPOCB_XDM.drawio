@@ -1,0 +1,371 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Oldal-1" id="IHnXGsn-qwscC-FG8M5-">
+    <mxGraphModel dx="3591" dy="1775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="root_el" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="fitnesz_nyilvantartas" vertex="1">
+          <mxGeometry height="70" width="140" x="1250" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_tk" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="TagsagiKartya" vertex="1">
+          <mxGeometry height="40" width="120" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_root_tk" edge="1" parent="1" source="ent_tk" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="root_el">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pk_tk" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" value="KartyaKod" vertex="1">
+          <mxGeometry height="60" width="120" x="-160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pk_tk" edge="1" parent="1" source="pk_tk" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="ent_tk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_tk_tag" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="T_TK" vertex="1">
+          <mxGeometry height="60" width="100" x="190" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fk_tk_tag" edge="1" parent="1" source="ent_tk" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="fk_tk_tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tk_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Tipus" vertex="1">
+          <mxGeometry height="40" width="100" x="-100" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tk_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Allapot" vertex="1">
+          <mxGeometry height="40" width="100" x="10" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tk_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="KiadvaDatum" vertex="1">
+          <mxGeometry height="40" width="100" x="120" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tk_1" edge="1" parent="1" source="a_tk_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_tk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tk_2" edge="1" parent="1" source="a_tk_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_tk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tk_3" edge="1" parent="1" source="a_tk_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_tk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tk_1" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="-60" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tk_2" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="50" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tk_3" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="160" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="er_tk_1" edge="1" parent="1" source="r_tk_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tk_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_tk_2" edge="1" parent="1" source="r_tk_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tk_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_tk_3" edge="1" parent="1" source="r_tk_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tk_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_tag" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="Tag" vertex="1">
+          <mxGeometry height="40" width="100" x="600" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_root_tag" edge="1" parent="1" source="ent_tag" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="root_el">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pk_tag" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" value="Tkod" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pk_tag" edge="1" parent="1" source="pk_tag" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="ent_tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tag_cim" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Cim" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tag_tel" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="Telefon" vertex="1">
+          <mxGeometry height="40" width="100" x="600" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tag_szul" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="SzuletesiEv" vertex="1">
+          <mxGeometry height="40" width="100" x="730" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tag_1" edge="1" parent="1" source="a_tag_cim" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tag_2" edge="1" parent="1" source="a_tag_tel" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_tag_3" edge="1" parent="1" source="a_tag_szul" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tag_tel" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="640" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_tag_szul" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="770" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="er_tag_tel" edge="1" parent="1" source="r_tag_tel" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tag_tel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_tag_szul" edge="1" parent="1" source="r_tag_szul" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tag_szul">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_cim_varos" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Varos" vertex="1">
+          <mxGeometry height="40" width="100" x="360" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="a_cim_utca" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Utca" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="a_cim_hsz" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Hazszam" vertex="1">
+          <mxGeometry height="40" width="100" x="580" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cim_1" edge="1" parent="1" source="a_cim_varos" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tag_cim">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cim_2" edge="1" parent="1" source="a_cim_utca" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tag_cim">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cim_3" edge="1" parent="1" source="a_cim_hsz" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_tag_cim">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_cim_1" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="400" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="r_cim_2" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="510" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="r_cim_3" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="620" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="er_cim_1" edge="1" parent="1" source="r_cim_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_cim_varos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_cim_2" edge="1" parent="1" source="r_cim_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_cim_utca">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_cim_3" edge="1" parent="1" source="r_cim_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_cim_hsz">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_jel" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="Jelentkezes" vertex="1">
+          <mxGeometry height="40" width="110" x="1020" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_root_jel" edge="1" parent="1" source="ent_jel" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="root_el">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_jel_tag" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="T_J" vertex="1">
+          <mxGeometry height="60" width="100" x="870" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fk_jel_tag" edge="1" parent="1" source="fk_jel_tag" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="ent_jel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_jel_ora" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="O_J" vertex="1">
+          <mxGeometry height="60" width="100" x="1180" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fk_jel_ora" edge="1" parent="1" source="ent_jel" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="fk_jel_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_jel_datum" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="JelentkezDatum" vertex="1">
+          <mxGeometry height="40" width="110" x="1020" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e_jel_1" edge="1" parent="1" source="a_jel_datum" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_jel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_jel_1" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="1065" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="er_jel_1" edge="1" parent="1" source="r_jel_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_jel_datum">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_ora" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="Ora" vertex="1">
+          <mxGeometry height="40" width="100" x="1500" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_root_ora" edge="1" parent="1" source="ent_ora" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="root_el">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pk_ora" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" value="Okod" vertex="1">
+          <mxGeometry height="60" width="120" x="1290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pk_ora" edge="1" parent="1" source="pk_ora" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="ent_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ora_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Megnevezes" vertex="1">
+          <mxGeometry height="40" width="100" x="1380" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ora_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Idopont" vertex="1">
+          <mxGeometry height="40" width="100" x="1500" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_ora_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="MaxLetszam" vertex="1">
+          <mxGeometry height="40" width="100" x="1630" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ora_1" edge="1" parent="1" source="a_ora_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ora_2" edge="1" parent="1" source="a_ora_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ora_3" edge="1" parent="1" source="a_ora_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ora_1" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="1420" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ora_2" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="1540" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ora_3" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="1670" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="er_ora_1" edge="1" parent="1" source="r_ora_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_ora_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_ora_2" edge="1" parent="1" source="r_ora_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_ora_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_ora_3" edge="1" parent="1" source="r_ora_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_ora_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_edzo" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="Edzo" vertex="1">
+          <mxGeometry height="40" width="100" x="1940" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_root_edzo" edge="1" parent="1" source="ent_edzo" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="root_el">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pk_edzo" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" value="Ekod" vertex="1">
+          <mxGeometry height="60" width="120" x="1780" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pk_edzo" edge="1" parent="1" source="pk_edzo" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="ent_edzo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_edzo_ora" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="O_E" vertex="1">
+          <mxGeometry height="60" width="100" x="2120" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fk_edzo_ora" edge="1" parent="1" source="ent_edzo" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="fk_edzo_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_edzo_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Nev" vertex="1">
+          <mxGeometry height="40" width="100" x="1820" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_edzo_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Szakirany" vertex="1">
+          <mxGeometry height="40" width="100" x="1940" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_edzo_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Email" vertex="1">
+          <mxGeometry height="40" width="100" x="2060" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e_edzo_1" edge="1" parent="1" source="a_edzo_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_edzo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_edzo_2" edge="1" parent="1" source="a_edzo_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_edzo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_edzo_3" edge="1" parent="1" source="a_edzo_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_edzo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_edzo_1" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="1860" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_edzo_2" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="1980" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_edzo_3" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="2100" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="er_edzo_1" edge="1" parent="1" source="r_edzo_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_edzo_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_edzo_2" edge="1" parent="1" source="r_edzo_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_edzo_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_edzo_3" edge="1" parent="1" source="r_edzo_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_edzo_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_terem" parent="1" style="ellipse;shape=doubleEllipse;margin=3;whiteSpace=wrap;html=1;align=center;" value="Terem" vertex="1">
+          <mxGeometry height="40" width="100" x="2400" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="e_root_terem" edge="1" parent="1" source="ent_terem" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="root_el">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pk_terem" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" value="TeremKod" vertex="1">
+          <mxGeometry height="60" width="120" x="2240" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pk_terem" edge="1" parent="1" source="pk_terem" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="ent_terem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_terem_ora" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="O_T" vertex="1">
+          <mxGeometry height="60" width="100" x="2590" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fk_terem_ora" edge="1" parent="1" source="ent_terem" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="fk_terem_ora">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_terem_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="TeremSzam" vertex="1">
+          <mxGeometry height="40" width="100" x="2280" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_terem_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Kapacitas" vertex="1">
+          <mxGeometry height="40" width="100" x="2400" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="a_terem_3" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Emelet" vertex="1">
+          <mxGeometry height="40" width="100" x="2520" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e_terem_1" edge="1" parent="1" source="a_terem_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_terem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_terem_2" edge="1" parent="1" source="a_terem_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_terem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_terem_3" edge="1" parent="1" source="a_terem_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="ent_terem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_terem_1" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="2320" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_terem_2" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="2440" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r_terem_3" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="20" x="2560" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="er_terem_1" edge="1" parent="1" source="r_terem_1" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_terem_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_terem_2" edge="1" parent="1" source="r_terem_2" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_terem_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_terem_3" edge="1" parent="1" source="r_terem_3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="a_terem_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ref_1" edge="1" parent="1" source="pk_tag" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=classic;startFill=1;" target="fk_tk_tag">
+          <mxGeometry relative="1" x="-0.1657" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="450" />
+              <mxPoint x="240" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref_2" edge="1" parent="1" source="pk_tag" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=classic;startFill=1;" target="fk_jel_tag">
+          <mxGeometry relative="1" x="0.1205" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="660" />
+              <mxPoint x="920" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref_3" edge="1" parent="1" source="pk_ora" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=classic;startFill=1;" target="fk_jel_ora">
+          <mxGeometry relative="1" x="-0.1125" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="470" />
+              <mxPoint x="1230" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref_4" edge="1" parent="1" source="pk_ora" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=classic;startFill=1;" target="fk_edzo_ora">
+          <mxGeometry relative="1" x="0.0872" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="500" />
+              <mxPoint x="2170" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref_5" edge="1" parent="1" source="pk_ora" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=1;startArrow=classic;startFill=1;" target="fk_terem_ora">
+          <mxGeometry relative="1" x="-0.0157" as="geometry">
+            <Array as="points">
+              <mxPoint x="1360" y="550" />
+              <mxPoint x="2640" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,64 @@
+=== FITNESZ NYILVÁNTARTÁS (DOM BLOCK READ) ===
+
+--- EDZŐK ---
+Edző [Ekod=E01, Okod=O01]
+  Név: Kovács Gábor
+  Szakirány: Funkcionális edzés
+  Email: kovacs.gabor@fitnesz.hu
+
+Edző [Ekod=E02, Okod=O02]
+  Név: Szabó Eszter
+  Szakirány: Gerinctorna és pilates
+  Email: szabo.eszter@fitnesz.hu
+
+--- TERMEK ---
+Terem [TeremKod=TR01, Okod=O01]
+  Terem szám: 101
+  Kapacitás: 20
+  Emelet: 1
+
+Terem [TeremKod=TR02, Okod=O02]
+  Terem szám: 204
+  Kapacitás: 15
+  Emelet: 2
+
+--- ÓRÁK ---
+Óra [Okod=O01]
+  Megnevezés: Reggeli köredzés
+  Időpont: 2026-12-03T08:00:00
+  Max létszám: 20
+
+Óra [Okod=O02]
+  Megnevezés: Esti gerinctorna
+  Időpont: 2026-12-03T18:00:00
+  Max létszám: 15
+
+--- TAGOK ---
+Tag [Tkod=T01]
+  Cím: Miskolc, Egyetemváros 12
+  Telefonok: +36301112233, +36204445566
+  Születési év: 1999
+
+Tag [Tkod=T02]
+  Cím: Miskolc, Széchenyi utca 45
+  Telefonok: +36702223344, +36309998877
+  Születési év: 2001
+
+--- TAGSÁGI KÁRTYÁK ---
+Tagsági kártya [KartyaKod=K01, Tkod=T01]
+  Típus: Havi bérletes
+  Állapot: Aktiv
+  Kiadva: 2026-11-01
+
+Tagsági kártya [KartyaKod=K02, Tkod=T02]
+  Típus: Diák
+  Állapot: Aktiv
+  Kiadva: 2026-11-15
+
+--- JELENTKEZÉSEK ---
+Jelentkezés [Tkod=T01, Okod=O01]
+  Jelentkezés dátuma: 2026-11-28
+
+Jelentkezés [Tkod=T02, Okod=O02]
+  Jelentkezés dátuma: 2026-11-29
+

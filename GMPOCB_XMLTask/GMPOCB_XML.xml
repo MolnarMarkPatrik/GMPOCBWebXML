@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fitnesz_nyilvantartas xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                       xsi:noNamespaceSchemaLocation="GMPOCB_XMLSchema.xsd">
+
+    <!-- ==================== EDZŐK ==================== -->
+     <!-- E01 Kovács Gábor edző -->
+    <Edzo Ekod="E01" Okod="O01">
+        <Nev>Kovács Gábor</Nev>
+        <Szakirany>Funkcionális edzés</Szakirany>
+        <Email>kovacs.gabor@fitnesz.hu</Email>
+    </Edzo>
+
+    <!-- E02 Szabó Eszter edző -->
+    <Edzo Ekod="E02" Okod="O02">
+        <Nev>Szabó Eszter</Nev>
+        <Szakirany>Gerinctorna és pilates</Szakirany>
+        <Email>szabo.eszter@fitnesz.hu</Email>
+    </Edzo>
+
+    <!-- ==================== TERMEK ==================== -->
+     <!-- TR01 101-es terem -->
+    <Terem TeremKod="TR01" Okod="O01">
+        <TeremSzam>101</TeremSzam>
+        <Kapacitas>20</Kapacitas>
+        <Emelet>1</Emelet>
+    </Terem>
+
+    <!-- TR02 204-es terem -->
+    <Terem TeremKod="TR02" Okod="O02">
+        <TeremSzam>204</TeremSzam>
+        <Kapacitas>15</Kapacitas>
+        <Emelet>2</Emelet>
+    </Terem>
+    
+    <!-- ==================== ÓRÁK ==================== -->
+    <Ora Okod="O01">
+        <Megnevezes>Reggeli köredzés</Megnevezes>
+        <Idopont>2026-12-03T08:00:00</Idopont>
+        <MaxLetszam>20</MaxLetszam>
+    </Ora>
+
+    <Ora Okod="O02">
+        <Megnevezes>Esti gerinctorna</Megnevezes>
+        <Idopont>2026-12-03T18:00:00</Idopont>
+        <MaxLetszam>15</MaxLetszam>
+    </Ora>
+
+    <!-- ==================== TAGOK ==================== -->
+    <!-- T01 tag példány -->
+    <Tag Tkod="T01">
+        <Cim>
+            <Varos>Miskolc</Varos>
+            <Utca>Egyetemváros</Utca>
+            <Hazszam>12</Hazszam>
+        </Cim>
+        <Telefon>+36301112233</Telefon>
+        <Telefon>+36204445566</Telefon>
+        <SzuletesiEv>1999</SzuletesiEv>
+    </Tag>
+
+    <!-- T02 tag példány -->
+    <Tag Tkod="T02">
+        <Cim>
+            <Varos>Miskolc</Varos>
+            <Utca>Széchenyi utca</Utca>
+            <Hazszam>45</Hazszam>
+        </Cim>
+        <Telefon>+36702223344</Telefon>
+        <Telefon>+36309998877</Telefon>
+        <SzuletesiEv>2001</SzuletesiEv>
+    </Tag>
+
+    <!-- ==================== TAGSÁGI KÁRTYÁK ==================== -->
+     <!-- K01 bérlet -->
+    <TagsagiKartya KartyaKod="K01" Tkod="T01">
+        <Tipus>Havi bérletes</Tipus>
+        <Allapot>Aktiv</Allapot>
+        <KiadvaDatum>2026-11-01</KiadvaDatum>
+    </TagsagiKartya>
+
+    <!-- K02 kártya -->
+    <TagsagiKartya KartyaKod="K02" Tkod="T02">
+        <Tipus>Diák</Tipus>
+        <Allapot>Aktiv</Allapot>
+        <KiadvaDatum>2026-11-15</KiadvaDatum>
+    </TagsagiKartya>
+
+    <!-- ==================== JELENTKEZÉSEK M:N  ==================== -->
+     <!-- Jelentkezés T01 - O01 -->
+    <Jelentkezes Tkod="T01" Okod="O01">
+        <JelentkezDatum>2026-11-28</JelentkezDatum>
+    </Jelentkezes>
+
+    <!-- Jelentkezés T02 - O02 -->
+    <Jelentkezes Tkod="T02" Okod="O02">
+        <JelentkezDatum>2026-11-29</JelentkezDatum>
+    </Jelentkezes>
+
+</fitnesz_nyilvantartas>
